@@ -1,0 +1,31 @@
+.navbar{
+    height:100px;
+    width:100%;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap: 60%;
+    
+
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 20px;
+    font-family: 'Arial', sans-serif;
+    border-radius: 20px;
+}
+
+.logo2{
+   font-size:15px;
+    font-weight:bold;
+    background-color: #ada7a7;
+    color: #000000;
+    padding: 10px 20px;
+    font-family: 'Arial', sans-serif;
+    border-radius: 20px;
+}
+
