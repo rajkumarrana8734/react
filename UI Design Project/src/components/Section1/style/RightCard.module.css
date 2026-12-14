@@ -1,0 +1,97 @@
+.card {
+  position: relative; /* Zaroori: taaki andar ka text is card ke andar hi rahe */
+  height: 90%;
+  width: 290px;
+  flex-shrink: 0;
+  margin-left: 20px;
+  border-radius: 28px;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+/* Image ke upar text overlay + dark gradient taaki white text saaf dikhe */
+.overlay {
+  position: absolute;
+  inset: 0; /* top: 0, right: 0, bottom: 0, left: 0 */
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.1) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.75) 100%
+  );
+  padding: 24px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Upar wala number badge ("1") */
+.topBadge h2 {
+  width: 36px;
+  height: 36px;
+  background-color: #ffffff;
+  color: #111827;
+  border-radius: 50%;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Niche wala paragraph aur button section */
+.bottomContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.desc {
+  color: #ffffff;
+  font-size: 1.05rem;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pillBtn {
+  background-color: #3b6ef6;
+  color: #ffffff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.arrowBtn {
+  width: 44px;
+  height: 44px;
+  background-color: #3b6ef6;
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

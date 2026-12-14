@@ -1,0 +1,15 @@
+.container {
+  height: 90%;
+  width:60%;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  cursor: grab;
+  user-select: none; 
+
+}
+
+.container:active {
+  cursor: grabbing;
+}

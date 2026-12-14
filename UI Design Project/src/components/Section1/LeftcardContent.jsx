@@ -1,9 +1,13 @@
-import React from 'react'
+
+import styles from './style/LeftSide.module.css'
+import Hero from './Hero'
+import Arrow from './Arrow'
 
 const LeftcardContent = () => {
   return (
-    <div>
-      
+    <div className={styles.container}>
+     <Hero />
+     <Arrow />
     </div>
   )
 }
