@@ -5,7 +5,7 @@ import { ArrowUpRight } from 'lucide-react'
 const Arrow = () => {
   return (
    <div className={styles.Arrow}>
-      <ArrowUpRight className={styles.icon} />
+      <a href="#"> <ArrowUpRight className={styles.icon} /></a>
     </div>
   )
 }

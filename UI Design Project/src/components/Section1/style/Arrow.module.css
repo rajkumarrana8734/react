@@ -9,4 +9,7 @@
   color: black;
   stroke-width: 2;
 }
-
+.icon:hover{
+ color: blue;
+ 
+}
