@@ -62,20 +62,22 @@ export default App
 
 
 // const App = () => {
+//   const [users, setUser] = useState({ name: "raj", age: 20 });
 
-//   const [users, setuser] = useState({name:"raj",age:20});
-
-//   function btn(){
-//      const newuser =[...users]
-//      newuser.name = "narayan"
-//      setuser(newuser)
+//   function btn() {
+//     // Curly braces {} use karein object copy karne ke liye
+//     const newUser = { ...users, name: "narayan" };
+//     setUser(newUser);
 //   }
+
 //   return (
 //     <div>
-//       <h1>user:{users.name} {users.age}</h1>
-//       <button onClick={btn}></button>
+//       <h1>user: {users.name} {users.age}</h1>
+//       <button onClick={btn}>Change Name</button>
 //     </div>
-//   )
-// }
+//   );
+// };
 
-// export default App
+// export default App;
+
+
