@@ -1,0 +1,37 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(27, 26, 26);
+}
+
+div{
+    border:2px solid rgb(173, 146, 146);
+    background-color: #efefef;
+    border-radius: 20px;
+}
+
+button{
+    font-size: 40px;
+    padding:10px 20px;
+    margin:10px;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    font-size: 90px;
+    background-color: gainsboro;
+    color:red;
+}
+
+button:hover{
+  background-color: aquamarine;
+}
