@@ -1,10 +1,16 @@
-import React from 'react'
+import { useState } from "react";
+
+``
 
 const App = () => {
 
-const formSubmit = (e)=>{
-      alert('submited');
+
+  const [title, setTitle] = useState('');
+const formSubmit = (e) => {
       e.preventDefault();
+      alert('submited by',title);
+    console.log('submited by',title);
+      setTitle('');
 }
 
   return (
@@ -12,7 +18,9 @@ const formSubmit = (e)=>{
       <form onSubmit={(e)=>{
    formSubmit(e); 
       }}>
-        <input required type="text" placeholder='enter'/><br/>
+        <input  value={title} type="text" placeholder='enter' onChange={(e)=>{
+            setTitle(e.target.value);
+        }}/><br/>
         <button>Click</button>
       </form>
     </div>
