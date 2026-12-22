@@ -82,7 +82,7 @@ h1 {
   transform: scale(0.98);
 }
 
-/* Recent Notes Section */
+
 
 .recent-notes {
   width: 50%;
@@ -95,7 +95,7 @@ h1 {
   gap: 25px;
 }
 
-/* Notebook Card */
+
 
 .card {
   position: relative;
@@ -160,7 +160,7 @@ h1 {
   background-color: #c91f2b;
 }
 
-/* Mobile Responsive */
+
 
 @media (max-width: 768px) {
 

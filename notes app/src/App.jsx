@@ -11,7 +11,7 @@ const App = () => {
     e.preventDefault();
 
     if (heading.trim() === "" || details.trim() === "") {
-      alert("Please enter heading and details");
+      alert("Please add heading and details");
       return;
     }
 
@@ -50,7 +50,7 @@ const App = () => {
 
           <textarea
             className="inp2"
-            placeholder="Write Details here"
+            placeholder="Write Details here..."
             value={details}
             onChange={(e) => setDetails(e.target.value)}
           ></textarea>
