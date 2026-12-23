@@ -1,17 +1,30 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import "./App.css";
 
 const App = () => {
 
   const [heading, setHeading] = useState("");
   const [details, setDetails] = useState("");
-  const [notes, setNotes] = useState([]);
+
+  // 🟢 NEW: Load notes from localStorage
+  const [notes, setNotes] = useState(() => {
+    const savedNotes = localStorage.getItem("notes");
+    return savedNotes ? JSON.parse(savedNotes) : [];
+  });
+
+  // 🟢 NEW: Save notes in localStorage
+  useEffect(() => {
+    localStorage.setItem(
+      "notes",
+      JSON.stringify(notes)
+    );
+  }, [notes]);
 
   const formHandling = (e) => {
     e.preventDefault();
 
     if (heading.trim() === "" || details.trim() === "") {
-      alert("Please add heading and details");
+      alert("Please enter heading and details");
       return;
     }
 
@@ -28,7 +41,10 @@ const App = () => {
   };
 
   const deleteNote = (id) => {
-    const updatedNotes = notes.filter((note) => note.id !== id);
+    const updatedNotes = notes.filter(
+      (note) => note.id !== id
+    );
+
     setNotes(updatedNotes);
   };
 
@@ -50,7 +66,7 @@ const App = () => {
 
           <textarea
             className="inp2"
-            placeholder="Write Details here..."
+            placeholder="Write Details here"
             value={details}
             onChange={(e) => setDetails(e.target.value)}
           ></textarea>
