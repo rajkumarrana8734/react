@@ -1,0 +1,13 @@
+button{
+  padding:10px 20px;
+  margin:20px;
+  font-size: 30px;
+}
+
+.show{
+  color: green;
+}
+
+.show2{
+  color: red;
+}
